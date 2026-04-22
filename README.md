@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project analyzes the Titanic dataset to understand how gender, passenger class, and age affected survival.
+This project analyzes the Titanic dataset to understand how gender, passenger class and age affected survival.
 
 ---
 
